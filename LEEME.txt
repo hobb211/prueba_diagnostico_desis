@@ -16,4 +16,5 @@ Instalación sin Docker
 3. Importar el esquema existente en SQL/schema.sql
 4. Poblar la base de datos con SQL/seeder.sql
 5. Ajustar el host, usuario, contraseña y puerto en php/bd.php segun su entorno.
-6. Levantar el servidor PHP
+6. Levantar el servidor PHP 
+    php -S localhost:8000 (puede ser usado cualquier puerto)
