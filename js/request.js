@@ -40,6 +40,7 @@ export function createProduct(){
             const res = JSON.parse(xhr.responseText);
             if (xhr.status === 201) {
                 alert('Producto guardado correctamente');
+                form.reset();
             } else {
                 if (res && res.errores) {
                     alert('Errores al guardar el producto:\n' + JSON.stringify(res.errores));
