@@ -1,0 +1,19 @@
+Prueba Diagnostico Desis
+
+REQUISITOS
+- PHP 8.3
+- PostgreSQL 18
+- Docker (opcional, recomendado)
+
+Instalación con Docker
+1. Clonar el repositorio
+2. Ejecutar desde la raiz en la terminal: 
+    docker compose up
+
+Instalación sin Docker
+1. Clonar el repositorio
+2. Crear la base de datos
+3. Importar el esquema existente en SQL/schema.sql
+4. Poblar la base de datos con SQL/seeder.sql
+5. Ajustar el host, usuario, contraseña y puerto en php/bd.php segun su entorno.
+6. Levantar el servidor PHP

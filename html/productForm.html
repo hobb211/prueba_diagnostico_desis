@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <title>Formulario de Producto</title>
+</head>
+<body>
+    <div class="card">
+        <h1>Formulario de Producto</h1>
+        <form id="product-form">
+            <div class="inputs">
+                <label>
+                    Código
+                    <input id="codigo" name="codigo" type="text">
+                </label>
+                <label>
+                    Nombre
+                    <input id="nombre" name="nombre" type="text">
+                </label>
+                <label>
+                    Bodega
+                    <select name="bodega" id="select-bodega">
+                        <option value=""></option>
+                    </select>
+                </label>
+                <label>
+                    Sucursal
+                    <select name="sucursal" id="select-sucursal" disabled>
+                        <option value=""></option>
+                    </select>
+                </label>
+                <label>
+                    Moneda
+                    <select name="moneda" id="select-moneda">
+                        <option value=""></option>
+                    </select>
+                </label>
+                <label>
+                    Precio
+                    <input type="text" id="precio" name="precio">
+                </label>
+            </div>
+            <fieldset>
+                <legend>Material del Producto</legend>
+                <label>
+                    <input type="checkbox" name="material[]" value="1">
+                    Plástico
+                </label>
+                <label>
+                    <input type="checkbox" name="material[]" value="2">
+                    Metal
+                </label>
+                <label>
+                    <input type="checkbox" name="material[]" value="3">
+                    Madera
+                </label>
+                <label>
+                    <input type="checkbox" name="material[]" value="4">
+                    Vidrio
+                </label>
+                <label>
+                    <input type="checkbox" name="material[]" value="5">
+                    Textil
+                </label>
+            </fieldset>
+            <label class="textarea-descripcion">
+                Descripción
+                <textarea name="descripcion" id="descripcion"></textarea>
+            </label>
+            <div class="boton">
+                <button type="submit">Guardar Producto</button>
+            </div>
+        </form>
+    </div>
+    <script type="module" src="../js/main.js"></script>
+</body>
+</html>
